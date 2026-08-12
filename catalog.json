@@ -1,0 +1,19 @@
+{
+  "catalog": 1,
+  "packages": [
+    {
+      "id": "mailpit",
+      "name": "Mailpit",
+      "summary": "Local SMTP sink with a web inbox: every mail your projects send is captured instead of delivered.",
+      "homepage": "https://mailpit.axllent.org",
+      "license": "MIT",
+      "version": "1.22.3",
+      "url": "https://github.com/romoez/catalog-test/releases/download/v1/mailpit-1.22.3.takapes",
+      "sha256": "dad501ded58329a64064877badc01ce6c0fa9a9b2ace5c5d96e1e030ce2a31af",
+      "size": 10711965,
+      "requires": {
+        "takapes": ">=0.4.0"
+      }
+    }
+  ]
+}

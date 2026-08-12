@@ -1,0 +1,8 @@
+# The packages themselves are Release assets, not repository content: they
+# are large binaries replaced wholesale on every version, and git would keep
+# every one of them forever. catalog.json is the opposite - small, text,
+# edited by hand, worth a diff - so that one IS tracked.
+#
+# This is the same authored-vs-vendor split the main repository's addons/
+# folder uses, for the same reason.
+release-assets/
